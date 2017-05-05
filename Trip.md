@@ -1,7 +1,7 @@
 # Let's get inspired and select something nice!
 
 
-##Example entry:
+## Example entry:
 
 
 |  |  |
