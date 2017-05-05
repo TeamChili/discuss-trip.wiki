@@ -3,8 +3,9 @@
 
 ##Example entry:
 
-|||
----
+
+|  |  |
+| ------------- | ------------- |
 |location: | Sniezka, CZ/PL |
 | distance from Munich: | 560 km, 7 h by car |
 | cable car/lift: | yes |
