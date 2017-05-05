@@ -1,4 +1,4 @@
-# Let's get inspired and select something nice!
+# Let's get inspired and do something nice!
 
 
 ## Example entry:
