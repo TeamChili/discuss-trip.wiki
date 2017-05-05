@@ -13,6 +13,8 @@
 | hostel on top: | yes | 
 | shower: | maybe | 
 scenario  
+
+
 We leave on Friday evening, drive all night and socialize/drink in bus/train, in morning we start climibng then we are on top, drink more, take shower and go back. 
 
 ## end of example
